@@ -59,19 +59,19 @@ click link to download [KAFKA](http://kafka.apache.org/downloads) & [ZK](http://
   * server_1
     * _vi server.properties_
       * broker.id=1
-      * listeners=PLAINTEXT:/127.0.0.1/:9092
+      * listeners=PLAINTEXT://127.0.0.1:9092
       * log.dirs=/opt/kafka/logs/kafka1
       * zookeeper.connect=127.0.0.1:2181,127.0.0.1:2182,127.0.0.1:2183
   * server_2
     * _vi server.properties_
       * broker.id=2
-      * listeners=PLAINTEXT:/127.0.0.1/:9093
+      * listeners=PLAINTEXT://127.0.0.1:9093
       * log.dirs=/opt/kafka/logs/kafka2
       * zookeeper.connect=127.0.0.1:2181,127.0.0.1:2182,127.0.0.1:2183
   * server_3
     * _vi server.properties_
       * broker.id=3
-      * listeners=PLAINTEXT:/127.0.0.1/:9094
+      * listeners=PLAINTEXT://127.0.0.1:9094
       * log.dirs=/opt/kafka/logs/kafka3
       * zookeeper.connect=127.0.0.1:2181,127.0.0.1:2182,127.0.0.1:2183
 
