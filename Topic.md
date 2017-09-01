@@ -5,3 +5,6 @@
 * kafka-topics.sh --list --zookeeper 127.0.0.1:2181
 * kafka-topics.sh --list --zookeeper 127.0.0.1:2182
 * kafka-topics.sh --list --zookeeper 127.0.0.1:2183
+
+### show consumer detail message
+* ./kafka-consumer-groups.sh --bootstrap-server host:9092 --describe  --group group_id
